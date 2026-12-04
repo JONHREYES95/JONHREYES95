@@ -4,7 +4,7 @@
 
 ### 👨‍💻 Ingeniero en Ciencias de la Computación en formación
 
-Soy estudiante de **7mo ciclo** en la Universidad Don Bosco con una meta clara: construir software robusto, escalable y eficiente. Mi enfoque no es solo escribir código, sino diseñar soluciones que soporten la carga del mundo real.
+Soy estudiante de **8mo ciclo** en la Universidad Don Bosco con una meta clara: construir software robusto, escalable y eficiente. Mi enfoque no es solo escribir código, sino diseñar soluciones que soporten la carga del mundo real.
 
 
 
